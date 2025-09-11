@@ -1,0 +1,41 @@
+nav{
+    display: flex;
+    background-color: cyan;
+    color: blue;
+    padding: 1rem;
+    justify-content: space-around;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+div{
+    border: 2px solid black;
+    padding: 1rem;
+    margin: 1rem;
+    display: flex;
+    flex-direction: row;
+    background-color: bisque;
+    justify-content: space-around;
+    align-items: center;
+}
+
+button {
+  background: #298a02;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  border-top: 1px solid #ccc;
+  margin-top: 30px;
+}
